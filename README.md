@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hey, I'm Eya 👋
 
-<!--
-**WhellyMcart/WhellyMcart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Cloud Engineer | Python & AI | Student Entrepreneur
 
-Here are some ideas to get you started:
+I'm an engineering student interested in building practical technology solutions at the intersection of **Artificial Intelligence, Python, and Cloud Computing**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning by building, exploring new technologies, and turning concepts into practical projects.
+
+### 🚀 What I'm working on
+
+- Exploring Artificial Intelligence and Machine Learning through hands-on projects.
+- Strengthening my Python programming and problem-solving skills.
+- Exploring Cloud Computing and AWS.
+- Developing entrepreneurial projects and digital products.
+
+### 🛠️ Technologies & Areas of Interest
+
+- **Programming:** Python
+- **Artificial Intelligence:** Machine Learning, Neural Networks, NLP, Search Algorithms
+- **Cloud:** AWS, Cloud Engineering
+- **Other Interests:** Automation, Data, Digital Entrepreneurship
+
+### 📜 Certifications & Learning
+
+- IBM – AI Literacy
+- GoMyCode – Python Essentials
+- Anthropic – AI Fluency Framework & Foundations
+- Anthropic – Claude 101
+- CS50 – Introduction to Artificial Intelligence with Python (project work)
+
+### 🌍 Beyond Code
+
+- Multilingual communication (5+ languages).
+- Interested in technology, entrepreneurship, and continuous learning.
+- Always looking for opportunities to build, experiment, and grow.
+
+---
+
+*Learning continuously. Building intentionally. Thinking beyond the code.*
