@@ -34,6 +34,9 @@ I enjoy learning by building, exploring new technologies, and turning concepts i
 - Interested in technology, entrepreneurship, and continuous learning.
 - Always looking for opportunities to build, experiment, and grow.
 
+### 📂 Featured Projects
+
+- [CS50 AI Portfolio](https://github.com/WhellyMcart/cs50-ai-portfolio) — 12 Python projects exploring search algorithms, logical inference, machine learning, reinforcement learning, neural networks, and NLP.
 ---
 
 *Learning continuously. Building intentionally. Thinking beyond the code.*
